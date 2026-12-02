@@ -5,9 +5,8 @@ message, to /output/entry.txt."""
 import os
 
 EXCUSE = (
-    "My thumb fell asleep halfway through my reply, so it just sent 'k' "
-    "and went on strike - it has filed a formal complaint about your "
-    "paragraph count."
+    "My thumb passed out halfway through paragraph two, hit 'k' on the "
+    "way down, and has filed a formal complaint about your paragraph count."
 )
 
 
